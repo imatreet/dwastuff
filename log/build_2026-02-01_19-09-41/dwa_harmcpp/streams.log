@@ -1,0 +1,34 @@
+[0.013s] Invoking command in '/home/reet/depth_ws/build/dwa_harmcpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/reet/depth_ws/build/dwa_harmcpp -- -j24 -l24
+[0.168s] [35m[1mConsolidate compiler generated dependencies of target points_filter_node[0m
+[0.168s] [ 50%] [32mBuilding CXX object CMakeFiles/points_filter_node.dir/src/points.cpp.o[0m
+[7.670s] [100%] [32m[1mLinking CXX executable points_filter_node[0m
+[8.355s] [100%] Built target points_filter_node
+[8.364s] Invoked command in '/home/reet/depth_ws/build/dwa_harmcpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/reet/depth_ws/build/dwa_harmcpp -- -j24 -l24
+[8.378s] Invoking command in '/home/reet/depth_ws/build/dwa_harmcpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/reet/depth_ws/build/dwa_harmcpp
+[8.381s] -- Install configuration: ""
+[8.381s] -- Installing: /home/reet/depth_ws/install/dwa_harmcpp/lib/dwa_harmcpp/points_filter_node
+[8.382s] -- Set runtime path of "/home/reet/depth_ws/install/dwa_harmcpp/lib/dwa_harmcpp/points_filter_node" to ""
+[8.382s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/launch
+[8.382s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/launch/sim.launch.py
+[8.382s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/launch/aeroplane.launch.py
+[8.382s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/urdf
+[8.382s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/urdf/car.sdf
+[8.382s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/urdf/car.urdf
+[8.382s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/world
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/world/empty.sdf
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/ament_index/resource_index/package_run_dependencies/dwa_harmcpp
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/ament_index/resource_index/parent_prefix_path/dwa_harmcpp
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/ament_prefix_path.sh
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/ament_prefix_path.dsv
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/path.sh
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/path.dsv
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.bash
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.sh
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.zsh
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.dsv
+[8.383s] -- Installing: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.dsv
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/ament_index/resource_index/packages/dwa_harmcpp
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/cmake/dwa_harmcppConfig.cmake
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/cmake/dwa_harmcppConfig-version.cmake
+[8.383s] -- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.xml
+[8.384s] Invoked command in '/home/reet/depth_ws/build/dwa_harmcpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/reet/depth_ws/build/dwa_harmcpp

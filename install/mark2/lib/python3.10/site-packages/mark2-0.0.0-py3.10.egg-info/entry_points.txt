@@ -1,0 +1,7 @@
+[console_scripts]
+apf = mark2.apf:main
+astar = mark2.astar:main
+controller = mark2.controller:main
+data_converter = mark2.data_converter:main
+dwa = mark2.dwa:main
+pythonnode = mark2.pythonnodetwo:main

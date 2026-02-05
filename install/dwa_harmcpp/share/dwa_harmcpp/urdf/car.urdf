@@ -1,0 +1,249 @@
+<?xml version="1.0"?>
+<!-- Created with Liquid Technologies Online Tools 1.0 (https://www.liquid-technologies.com) -->
+<robot name="gaddi">
+  <link name="base_link">
+    <inertial>
+      <mass value="5.0" />
+      <inertia ixx="0.12" ixy="0.0" ixz="0.0" iyy="0.15" iyz="0.0" izz="0.17" />
+      <origin xyz="0 0 0.3" rpy="0 0 0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <box size="1.0 0.6 0.3" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="1.0 0.6 0.3" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="camera_link">
+    <inertial>
+      <mass value="0.25" />
+      <inertia ixx="0.00015677" ixy="0.0" ixz="0.0" iyy="0.00015677" iyz="0.0" izz="0.0003125" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <cylinder radius="0.08" length="0.05" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.08" length="0.05" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lf_wheel">
+    <inertial>
+      <mass value="1.0" />
+      <inertia ixx="0.01" ixy="0.0" ixz="0.0" iyy="0.02" iyz="0.0" izz="0.03" />
+      <origin xyz="0 0 0" rpy="0 1.57 0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <cylinder radius="0.15" length="0.05" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.15" length="0.05" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rf_wheel">
+    <inertial>
+      <mass value="1.0" />
+      <inertia ixx="0.01" ixy="0.0" ixz="0.0" iyy="0.02" iyz="0.0" izz="0.03" />
+      <origin xyz="0 0 0" rpy="0 1.57 0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <cylinder radius="0.15" length="0.05" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.15" length="0.05" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lb_wheel">
+    <inertial>
+      <mass value="1.0" />
+      <inertia ixx="0.01" ixy="0.0" ixz="0.0" iyy="0.02" iyz="0.0" izz="0.03" />
+      <origin xyz="0 0 0" rpy="0 1.57 0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <cylinder radius="0.15" length="0.05" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.15" length="0.05" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rb_wheel">
+    <inertial>
+      <mass value="1.0" />
+      <inertia ixx="0.01" ixy="0.0" ixz="0.0" iyy="0.02" iyz="0.0" izz="0.03" />
+      <origin xyz="0 0 0" rpy="0 1.57 0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <cylinder radius="0.15" length="0.05" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.15" length="0.05" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="front_right" type="continuous">
+    <parent link="base_link" />
+    <child link="rf_wheel" />
+    <origin xyz="0.3 -0.325 -0.15" rpy="1.57 0 0" />
+    <axis xyz="0 0 -1" />
+  </joint>
+  <joint name="front_left" type="continuous">
+    <parent link="base_link" />
+    <child link="lf_wheel" />
+    <origin xyz="0.3 0.325 -0.15" rpy="1.57 0 0" />
+    <axis xyz="0 0 -1" />
+  </joint>
+  <joint name="back_right" type="continuous">
+    <parent link="base_link" />
+    <child link="rb_wheel" />
+    <origin xyz="-0.3 -0.325 -0.15" rpy="1.57 0 0" />
+    <axis xyz="0 0 -1" />
+  </joint>
+  <joint name="back_left" type="continuous">
+    <parent link="base_link" />
+    <child link="lb_wheel" />
+    <origin xyz="-0.3 0.325 -0.15" rpy="1.57 0 0" />
+    <axis xyz="0 0 -1" />
+  </joint>
+  <link name="dummy_link" />
+  <joint name="dummy_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="dummy_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="camera_boxy" type="fixed">
+    <parent link="base_link" />
+    <child link="camera_link" />
+    <origin xyz="0.12 0 0.50" rpy="0 0.10 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <gazebo reference="lf_wheel">
+    <surface>
+      <friction>
+        <ode>
+          <mu>0.42</mu>
+          <mu2>0.42</mu2>
+        </ode>
+      </friction>
+    </surface>
+  </gazebo>
+  <gazebo reference="rf_wheel">
+    <surface>
+      <friction>
+        <ode>
+          <mu>0.42</mu>
+          <mu2>0.42</mu2>
+        </ode>
+      </friction>
+    </surface>
+  </gazebo>
+  <gazebo reference="rb_wheel">
+    <surface>
+      <friction>
+        <ode>
+          <mu>0.42</mu>
+          <mu2>0.42</mu2>
+        </ode>
+      </friction>
+    </surface>
+  </gazebo>
+  <gazebo reference="lb_wheel">
+    <surface>
+      <friction>
+        <ode>
+          <mu>0.42</mu>
+          <mu2>0.42</mu2>
+        </ode>
+      </friction>
+    </surface>
+  </gazebo>
+  <gazebo>
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
+      <left_joint>front_left</left_joint>
+      <right_joint>front_right</right_joint>
+      <left_joint>back_left</left_joint>
+      <right_joint>back_right</right_joint>
+      <wheel_separation>0.65</wheel_separation>
+      <wheel_radius>0.15</wheel_radius>
+      <odom_frame>odom</odom_frame>
+      <base_frame>base_link</base_frame>
+      <topic>cmd_vel</topic>
+      <odom_topic>odom</odom_topic>
+      <update_rate>100</update_rate>
+    </plugin>
+  </gazebo>
+  <gazebo reference="camera_link">
+    <sensor name="rs_front" type="rgbd_camera">
+      <pose>0 0 0 0 0 0</pose>
+      <always_on>true</always_on>
+      <update_rate>30</update_rate>
+      <camera name="d455">
+        <horizontal_fov>1.52</horizontal_fov>
+        <image>
+          <width>640</width>
+          <height>480</height>
+          <format>R8G8B8</format>
+        </image>
+        <clip>
+          <near>0.05</near>
+          <far>6.0</far>
+        </clip>
+        <lens>
+          <intrinsics>
+            <fx>385.0</fx>
+            <fy>385.0</fy>
+            <cx>319.5</cx>
+            <cy>179.5</cy>
+            <s>0.0</s>
+          </intrinsics>
+        </lens>
+        <distortion>
+          <k1>0.0</k1>
+          <k2>0.0</k2>
+          <k3>0.0</k3>
+          <p1>0.0</p1>
+          <p2>0.0</p2>
+        </distortion>
+        <depth_camera>
+          <clip>
+            <near>0.4</near>
+            <far>6.0</far>
+          </clip>
+        </depth_camera>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.01</stddev>
+        </noise>
+      </camera>
+    </sensor>
+  </gazebo>
+</robot>
+       
+       
+
+        
+
+	

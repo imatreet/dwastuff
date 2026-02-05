@@ -1,0 +1,9 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/points_filter_node.dir/src/points.cpp.o[0m
+[01m[K/home/reet/depth_ws/src/dwa_harmcpp/src/points.cpp:[m[K In constructor ‘[01m[KMyNode::MyNode()[m[K’:
+[01m[K/home/reet/depth_ws/src/dwa_harmcpp/src/points.cpp:34:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_qos[m[K’ was not declared in this scope; did you mean ‘[01m[Ksensor_msgs[m[K’?
+   34 |         [01;31m[Ksensor_qos[m[K
+      |         [01;31m[K^~~~~~~~~~[m[K
+      |         [32m[Ksensor_msgs[m[K
+gmake[2]: *** [CMakeFiles/points_filter_node.dir/build.make:76: CMakeFiles/points_filter_node.dir/src/points.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/points_filter_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,2 @@
+Invoking command in '/home/reet/depth_ws/build/dwa_harmcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/opt/ros/humble /usr/bin/cmake --build /home/reet/depth_ws/build/dwa_harmcpp -- -j24 -l24
+Invoked command in '/home/reet/depth_ws/build/dwa_harmcpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/opt/ros/humble /usr/bin/cmake --build /home/reet/depth_ws/build/dwa_harmcpp -- -j24 -l24

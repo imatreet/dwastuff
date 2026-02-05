@@ -1,0 +1,28 @@
+[0.626s] Invoking command in '/home/reet/depth_ws/src/mark2': PYTHONPATH=/home/reet/depth_ws/build/mark2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mark2 build --build-base /home/reet/depth_ws/build/mark2/build install --record /home/reet/depth_ws/build/mark2/install.log --single-version-externally-managed install_data
+[0.787s] running egg_info
+[0.796s] writing ../../build/mark2/mark2.egg-info/PKG-INFO
+[0.796s] writing dependency_links to ../../build/mark2/mark2.egg-info/dependency_links.txt
+[0.796s] writing entry points to ../../build/mark2/mark2.egg-info/entry_points.txt
+[0.796s] writing requirements to ../../build/mark2/mark2.egg-info/requires.txt
+[0.796s] writing top-level names to ../../build/mark2/mark2.egg-info/top_level.txt
+[0.815s] reading manifest file '../../build/mark2/mark2.egg-info/SOURCES.txt'
+[0.815s] adding license file 'LICENSE'
+[0.815s] writing manifest file '../../build/mark2/mark2.egg-info/SOURCES.txt'
+[0.815s] running build
+[0.815s] running build_py
+[0.815s] running install
+[0.817s] running install_lib
+[0.828s] running install_data
+[0.828s] copying launch/gz.launch.py -> /home/reet/depth_ws/install/mark2/share/mark2/launch
+[0.828s] running install_egg_info
+[0.839s] removing '/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2-0.0.0-py3.10.egg-info' (and everything under it)
+[0.839s] Copying ../../build/mark2/mark2.egg-info to /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2-0.0.0-py3.10.egg-info
+[0.839s] running install_scripts
+[0.914s] Installing apf script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.914s] Installing astar script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.914s] Installing controller script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.914s] Installing data_converter script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.915s] Installing dwa script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.915s] Installing pythonnode script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.915s] writing list of installed files to '/home/reet/depth_ws/build/mark2/install.log'
+[0.935s] Invoked command in '/home/reet/depth_ws/src/mark2' returned '0': PYTHONPATH=/home/reet/depth_ws/build/mark2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mark2 build --build-base /home/reet/depth_ws/build/mark2/build install --record /home/reet/depth_ws/build/mark2/install.log --single-version-externally-managed install_data

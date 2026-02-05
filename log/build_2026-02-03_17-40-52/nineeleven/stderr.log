@@ -1,0 +1,7 @@
+/home/reet/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+  File "/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven/gogo.py", line 12
+    self.publisher=self.create_publisher(OverrideRCIn,'/mavros/rc/override',10))
+                                                                               ^
+SyntaxError: unmatched ')'
+

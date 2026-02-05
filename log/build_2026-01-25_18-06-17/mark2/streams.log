@@ -1,0 +1,68 @@
+[0.495s] Invoking command in '/home/reet/depth_ws/src/mark2': PYTHONPATH=/home/reet/depth_ws/build/mark2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mark2 build --build-base /home/reet/depth_ws/build/mark2/build install --record /home/reet/depth_ws/build/mark2/install.log --single-version-externally-managed install_data
+[0.641s] running egg_info
+[0.651s] creating ../../build/mark2/mark2.egg-info
+[0.651s] writing ../../build/mark2/mark2.egg-info/PKG-INFO
+[0.651s] writing dependency_links to ../../build/mark2/mark2.egg-info/dependency_links.txt
+[0.651s] writing entry points to ../../build/mark2/mark2.egg-info/entry_points.txt
+[0.651s] writing requirements to ../../build/mark2/mark2.egg-info/requires.txt
+[0.651s] writing top-level names to ../../build/mark2/mark2.egg-info/top_level.txt
+[0.651s] writing manifest file '../../build/mark2/mark2.egg-info/SOURCES.txt'
+[0.667s] reading manifest file '../../build/mark2/mark2.egg-info/SOURCES.txt'
+[0.667s] adding license file 'LICENSE'
+[0.668s] writing manifest file '../../build/mark2/mark2.egg-info/SOURCES.txt'
+[0.668s] running build
+[0.668s] running build_py
+[0.668s] creating /home/reet/depth_ws/build/mark2/build/lib/mark2
+[0.668s] copying mark2/__init__.py -> /home/reet/depth_ws/build/mark2/build/lib/mark2
+[0.668s] copying mark2/dwa.py -> /home/reet/depth_ws/build/mark2/build/lib/mark2
+[0.669s] copying mark2/apf.py -> /home/reet/depth_ws/build/mark2/build/lib/mark2
+[0.669s] copying mark2/pythonnodetwo.py -> /home/reet/depth_ws/build/mark2/build/lib/mark2
+[0.669s] copying mark2/data_converter.py -> /home/reet/depth_ws/build/mark2/build/lib/mark2
+[0.669s] copying mark2/astar.py -> /home/reet/depth_ws/build/mark2/build/lib/mark2
+[0.669s] copying mark2/controller.py -> /home/reet/depth_ws/build/mark2/build/lib/mark2
+[0.669s] running install
+[0.671s] running install_lib
+[0.680s] creating /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2
+[0.680s] copying /home/reet/depth_ws/build/mark2/build/lib/mark2/__init__.py -> /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2
+[0.680s] copying /home/reet/depth_ws/build/mark2/build/lib/mark2/dwa.py -> /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2
+[0.680s] copying /home/reet/depth_ws/build/mark2/build/lib/mark2/apf.py -> /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2
+[0.680s] copying /home/reet/depth_ws/build/mark2/build/lib/mark2/pythonnodetwo.py -> /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2
+[0.680s] copying /home/reet/depth_ws/build/mark2/build/lib/mark2/data_converter.py -> /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2
+[0.680s] copying /home/reet/depth_ws/build/mark2/build/lib/mark2/astar.py -> /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2
+[0.680s] copying /home/reet/depth_ws/build/mark2/build/lib/mark2/controller.py -> /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2
+[0.680s] byte-compiling /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2/__init__.py to __init__.cpython-310.pyc
+[0.680s] byte-compiling /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2/dwa.py to dwa.cpython-310.pyc
+[0.681s] byte-compiling /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2/apf.py to apf.cpython-310.pyc
+[0.682s] byte-compiling /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2/pythonnodetwo.py to pythonnodetwo.cpython-310.pyc
+[0.683s] byte-compiling /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2/data_converter.py to data_converter.cpython-310.pyc
+[0.683s] byte-compiling /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2/astar.py to astar.cpython-310.pyc
+[0.685s] byte-compiling /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2/controller.py to controller.cpython-310.pyc
+[0.685s] running install_data
+[0.685s] creating /home/reet/depth_ws/install/mark2/share/ament_index/resource_index/packages
+[0.685s] copying resource/mark2 -> /home/reet/depth_ws/install/mark2/share/ament_index/resource_index/packages
+[0.685s] copying package.xml -> /home/reet/depth_ws/install/mark2/share/mark2
+[0.685s] creating /home/reet/depth_ws/install/mark2/share/mark2/urdf
+[0.685s] copying urdf/car1.urdf -> /home/reet/depth_ws/install/mark2/share/mark2/urdf
+[0.685s] creating /home/reet/depth_ws/install/mark2/share/mark2/launch
+[0.685s] copying launch/gz.launch.py -> /home/reet/depth_ws/install/mark2/share/mark2/launch
+[0.686s] copying launch/display.launch.py -> /home/reet/depth_ws/install/mark2/share/mark2/launch
+[0.686s] copying launch/gazebo.launch.py -> /home/reet/depth_ws/install/mark2/share/mark2/launch
+[0.686s] copying launch/teleop.launch.py -> /home/reet/depth_ws/install/mark2/share/mark2/launch
+[0.686s] creating /home/reet/depth_ws/install/mark2/share/mark2/config
+[0.686s] copying config/camera_bridge.yaml -> /home/reet/depth_ws/install/mark2/share/mark2/config
+[0.686s] copying config/odom_bridge.yaml -> /home/reet/depth_ws/install/mark2/share/mark2/config
+[0.686s] creating /home/reet/depth_ws/install/mark2/share/mark2/worlds
+[0.686s] copying worlds/car1.sdf -> /home/reet/depth_ws/install/mark2/share/mark2/worlds
+[0.686s] copying worlds/wildthumper_runway.sdf -> /home/reet/depth_ws/install/mark2/share/mark2/worlds
+[0.686s] copying worlds/empty.sdf -> /home/reet/depth_ws/install/mark2/share/mark2/worlds
+[0.686s] running install_egg_info
+[0.695s] Copying ../../build/mark2/mark2.egg-info to /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2-0.0.0-py3.10.egg-info
+[0.695s] running install_scripts
+[0.761s] Installing apf script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.761s] Installing astar script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.761s] Installing controller script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.761s] Installing data_converter script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.761s] Installing dwa script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.761s] Installing pythonnode script to /home/reet/depth_ws/install/mark2/lib/mark2
+[0.761s] writing list of installed files to '/home/reet/depth_ws/build/mark2/install.log'
+[0.777s] Invoked command in '/home/reet/depth_ws/src/mark2' returned '0': PYTHONPATH=/home/reet/depth_ws/build/mark2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mark2 build --build-base /home/reet/depth_ws/build/mark2/build install --record /home/reet/depth_ws/build/mark2/install.log --single-version-externally-managed install_data

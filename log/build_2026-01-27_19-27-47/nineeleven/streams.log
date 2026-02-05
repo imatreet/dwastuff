@@ -1,0 +1,36 @@
+[0.576s] Invoking command in '/home/reet/depth_ws/src/nineeleven': PYTHONPATH=/home/reet/depth_ws/build/nineeleven/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nineeleven build --build-base /home/reet/depth_ws/build/nineeleven/build install --record /home/reet/depth_ws/build/nineeleven/install.log --single-version-externally-managed install_data
+[0.678s] /home/reet/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[0.678s]   warnings.warn(msg)
+[0.731s] running egg_info
+[0.740s] writing ../../build/nineeleven/nineeleven.egg-info/PKG-INFO
+[0.741s] writing dependency_links to ../../build/nineeleven/nineeleven.egg-info/dependency_links.txt
+[0.741s] writing entry points to ../../build/nineeleven/nineeleven.egg-info/entry_points.txt
+[0.741s] writing requirements to ../../build/nineeleven/nineeleven.egg-info/requires.txt
+[0.741s] writing top-level names to ../../build/nineeleven/nineeleven.egg-info/top_level.txt
+[0.760s] reading manifest file '../../build/nineeleven/nineeleven.egg-info/SOURCES.txt'
+[0.761s] writing manifest file '../../build/nineeleven/nineeleven.egg-info/SOURCES.txt'
+[0.761s] running build
+[0.761s] running build_py
+[0.761s] copying nineeleven/pythonnode.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven
+[0.761s] copying nineeleven/dwaish.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven
+[0.761s] copying nineeleven/__init__.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven
+[0.761s] copying nineeleven/pythonnodetwo.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven
+[0.761s] copying nineeleven/open3d_conversions.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven
+[0.762s] running install
+[0.764s] running install_lib
+[0.773s] copying /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven/dwaish.py -> /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven
+[0.774s] byte-compiling /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven/dwaish.py to dwaish.cpython-310.pyc
+[0.776s] running install_data
+[0.776s] copying resource/nineeleven -> /home/reet/depth_ws/install/nineeleven/share/ament_index/resource_index/packages
+[0.776s] copying package.xml -> /home/reet/depth_ws/install/nineeleven/share/nineeleven
+[0.776s] copying launch/gazebo2.launch.py -> /home/reet/depth_ws/install/nineeleven/share/nineeleven/launch
+[0.776s] copying urdf/car.urdf -> /home/reet/depth_ws/install/nineeleven/share/nineeleven/urdf
+[0.776s] running install_egg_info
+[0.786s] removing '/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven-0.0.0-py3.10.egg-info' (and everything under it)
+[0.786s] Copying ../../build/nineeleven/nineeleven.egg-info to /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven-0.0.0-py3.10.egg-info
+[0.787s] running install_scripts
+[0.858s] Installing dwa script to /home/reet/depth_ws/install/nineeleven/lib/nineeleven
+[0.858s] Installing pythonnode script to /home/reet/depth_ws/install/nineeleven/lib/nineeleven
+[0.858s] Installing pythonnodetwo script to /home/reet/depth_ws/install/nineeleven/lib/nineeleven
+[0.858s] writing list of installed files to '/home/reet/depth_ws/build/nineeleven/install.log'
+[0.877s] Invoked command in '/home/reet/depth_ws/src/nineeleven' returned '0': PYTHONPATH=/home/reet/depth_ws/build/nineeleven/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nineeleven build --build-base /home/reet/depth_ws/build/nineeleven/build install --record /home/reet/depth_ws/build/nineeleven/install.log --single-version-externally-managed install_data

@@ -1,0 +1,241 @@
+[0.056s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.056s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=24, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x79c952790820>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x79c95289dea0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x79c95289dea0>>, mixin_verb=('build',))
+[0.076s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.077s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.077s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.077s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.077s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.077s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.077s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/reet/depth_ws'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.092s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_harmcpp) by extensions ['ignore', 'ignore_ament_install']
+[0.093s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_harmcpp) by extension 'ignore'
+[0.093s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_harmcpp) by extension 'ignore_ament_install'
+[0.093s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_harmcpp) by extensions ['colcon_pkg']
+[0.093s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_harmcpp) by extension 'colcon_pkg'
+[0.093s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_harmcpp) by extensions ['colcon_meta']
+[0.093s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_harmcpp) by extension 'colcon_meta'
+[0.093s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_harmcpp) by extensions ['ros']
+[0.093s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_harmcpp) by extension 'ros'
+[0.094s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dwa_harmcpp' with type 'ros.ament_cmake' and name 'dwa_harmcpp'
+[0.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/mark2) by extensions ['ignore', 'ignore_ament_install']
+[0.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/mark2) by extension 'ignore'
+[0.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/mark2) by extension 'ignore_ament_install'
+[0.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/mark2) by extensions ['colcon_pkg']
+[0.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/mark2) by extension 'colcon_pkg'
+[0.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/mark2) by extensions ['colcon_meta']
+[0.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/mark2) by extension 'colcon_meta'
+[0.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/mark2) by extensions ['ros']
+[0.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/mark2) by extension 'ros'
+[0.095s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mark2' with type 'ros.ament_python' and name 'mark2'
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/nineeleven) by extensions ['ignore', 'ignore_ament_install']
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/nineeleven) by extension 'ignore'
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/nineeleven) by extension 'ignore_ament_install'
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/nineeleven) by extensions ['colcon_pkg']
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/nineeleven) by extension 'colcon_pkg'
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/nineeleven) by extensions ['colcon_meta']
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/nineeleven) by extension 'colcon_meta'
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/nineeleven) by extensions ['ros']
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/nineeleven) by extension 'ros'
+[0.095s] DEBUG:colcon.colcon_core.package_identification:Package 'src/nineeleven' with type 'ros.ament_python' and name 'nineeleven'
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.106s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.106s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.106s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/reet/depth_ws/install
+[0.107s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 358 installed packages in /opt/ros/humble
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.132s] Level 5:colcon.colcon_core.verb:set package 'dwa_harmcpp' build argument 'cmake_args' from command line to 'None'
+[0.132s] Level 5:colcon.colcon_core.verb:set package 'dwa_harmcpp' build argument 'cmake_target' from command line to 'None'
+[0.132s] Level 5:colcon.colcon_core.verb:set package 'dwa_harmcpp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.132s] Level 5:colcon.colcon_core.verb:set package 'dwa_harmcpp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.132s] Level 5:colcon.colcon_core.verb:set package 'dwa_harmcpp' build argument 'cmake_clean_first' from command line to 'False'
+[0.132s] Level 5:colcon.colcon_core.verb:set package 'dwa_harmcpp' build argument 'cmake_force_configure' from command line to 'False'
+[0.132s] Level 5:colcon.colcon_core.verb:set package 'dwa_harmcpp' build argument 'ament_cmake_args' from command line to 'None'
+[0.132s] Level 5:colcon.colcon_core.verb:set package 'dwa_harmcpp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.132s] Level 5:colcon.colcon_core.verb:set package 'dwa_harmcpp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.132s] DEBUG:colcon.colcon_core.verb:Building package 'dwa_harmcpp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/reet/depth_ws/build/dwa_harmcpp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/reet/depth_ws/install/dwa_harmcpp', 'merge_install': False, 'path': '/home/reet/depth_ws/src/dwa_harmcpp', 'symlink_install': False, 'test_result_base': None}
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'mark2' build argument 'cmake_args' from command line to 'None'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'mark2' build argument 'cmake_target' from command line to 'None'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'mark2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'mark2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'mark2' build argument 'cmake_clean_first' from command line to 'False'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'mark2' build argument 'cmake_force_configure' from command line to 'False'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'mark2' build argument 'ament_cmake_args' from command line to 'None'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'mark2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'mark2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.133s] DEBUG:colcon.colcon_core.verb:Building package 'mark2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/reet/depth_ws/build/mark2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/reet/depth_ws/install/mark2', 'merge_install': False, 'path': '/home/reet/depth_ws/src/mark2', 'symlink_install': False, 'test_result_base': None}
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'nineeleven' build argument 'cmake_args' from command line to 'None'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'nineeleven' build argument 'cmake_target' from command line to 'None'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'nineeleven' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'nineeleven' build argument 'cmake_clean_cache' from command line to 'False'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'nineeleven' build argument 'cmake_clean_first' from command line to 'False'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'nineeleven' build argument 'cmake_force_configure' from command line to 'False'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'nineeleven' build argument 'ament_cmake_args' from command line to 'None'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'nineeleven' build argument 'catkin_cmake_args' from command line to 'None'
+[0.133s] Level 5:colcon.colcon_core.verb:set package 'nineeleven' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.133s] DEBUG:colcon.colcon_core.verb:Building package 'nineeleven' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/reet/depth_ws/build/nineeleven', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/reet/depth_ws/install/nineeleven', 'merge_install': False, 'path': '/home/reet/depth_ws/src/nineeleven', 'symlink_install': False, 'test_result_base': None}
+[0.133s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.134s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.134s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/reet/depth_ws/src/dwa_harmcpp' with build type 'ament_cmake'
+[0.134s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/reet/depth_ws/src/dwa_harmcpp'
+[0.135s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.135s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.135s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.137s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/reet/depth_ws/src/mark2' with build type 'ament_python'
+[0.137s] Level 1:colcon.colcon_core.shell:create_environment_hook('mark2', 'ament_prefix_path')
+[0.137s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/mark2/share/mark2/hook/ament_prefix_path.ps1'
+[0.137s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/reet/depth_ws/install/mark2/share/mark2/hook/ament_prefix_path.dsv'
+[0.137s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/mark2/share/mark2/hook/ament_prefix_path.sh'
+[0.137s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.137s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.139s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/reet/depth_ws/src/nineeleven' with build type 'ament_python'
+[0.139s] Level 1:colcon.colcon_core.shell:create_environment_hook('nineeleven', 'ament_prefix_path')
+[0.139s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/nineeleven/share/nineeleven/hook/ament_prefix_path.ps1'
+[0.139s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/reet/depth_ws/install/nineeleven/share/nineeleven/hook/ament_prefix_path.dsv'
+[0.140s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/nineeleven/share/nineeleven/hook/ament_prefix_path.sh'
+[0.140s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.140s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.145s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/reet/depth_ws/build/dwa_harmcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/opt/ros/humble /usr/bin/cmake --build /home/reet/depth_ws/build/dwa_harmcpp -- -j24 -l24
+[0.260s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/reet/depth_ws/src/mark2'
+[0.260s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.260s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.264s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/reet/depth_ws/build/dwa_harmcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/opt/ros/humble /usr/bin/cmake --build /home/reet/depth_ws/build/dwa_harmcpp -- -j24 -l24
+[0.270s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/reet/depth_ws/build/dwa_harmcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/opt/ros/humble /usr/bin/cmake --install /home/reet/depth_ws/build/dwa_harmcpp
+[0.383s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/reet/depth_ws/src/nineeleven'
+[0.383s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.383s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.387s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dwa_harmcpp)
+[0.388s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/reet/depth_ws/build/dwa_harmcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/opt/ros/humble /usr/bin/cmake --install /home/reet/depth_ws/build/dwa_harmcpp
+[0.389s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp' for CMake module files
+[0.389s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp' for CMake config files
+[0.389s] Level 1:colcon.colcon_core.shell:create_environment_hook('dwa_harmcpp', 'cmake_prefix_path')
+[0.389s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/hook/cmake_prefix_path.ps1'
+[0.390s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/hook/cmake_prefix_path.dsv'
+[0.390s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/hook/cmake_prefix_path.sh'
+[0.390s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp/lib'
+[0.390s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp/bin'
+[0.390s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp/lib/pkgconfig/dwa_harmcpp.pc'
+[0.390s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp/lib/python3.10/site-packages'
+[0.391s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp/bin'
+[0.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.ps1'
+[0.391s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.dsv'
+[0.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.sh'
+[0.392s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.bash'
+[0.392s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.zsh'
+[0.393s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/reet/depth_ws/install/dwa_harmcpp/share/colcon-core/packages/dwa_harmcpp)
+[0.393s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dwa_harmcpp)
+[0.393s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp' for CMake module files
+[0.393s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp' for CMake config files
+[0.393s] Level 1:colcon.colcon_core.shell:create_environment_hook('dwa_harmcpp', 'cmake_prefix_path')
+[0.393s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/hook/cmake_prefix_path.ps1'
+[0.394s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/hook/cmake_prefix_path.dsv'
+[0.394s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/hook/cmake_prefix_path.sh'
+[0.394s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp/lib'
+[0.394s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp/bin'
+[0.394s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp/lib/pkgconfig/dwa_harmcpp.pc'
+[0.394s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp/lib/python3.10/site-packages'
+[0.394s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/dwa_harmcpp/bin'
+[0.394s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.ps1'
+[0.395s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.dsv'
+[0.395s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.sh'
+[0.395s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.bash'
+[0.395s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.zsh'
+[0.395s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/reet/depth_ws/install/dwa_harmcpp/share/colcon-core/packages/dwa_harmcpp)
+[0.659s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/reet/depth_ws/src/nineeleven': PYTHONPATH=/home/reet/depth_ws/build/nineeleven/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nineeleven build --build-base /home/reet/depth_ws/build/nineeleven/build install --record /home/reet/depth_ws/build/nineeleven/install.log --single-version-externally-managed install_data
+[0.665s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/reet/depth_ws/src/mark2': PYTHONPATH=/home/reet/depth_ws/build/mark2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mark2 build --build-base /home/reet/depth_ws/build/mark2/build install --record /home/reet/depth_ws/build/mark2/install.log --single-version-externally-managed install_data
+[0.930s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/mark2' for CMake module files
+[0.930s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/reet/depth_ws/src/mark2' returned '0': PYTHONPATH=/home/reet/depth_ws/build/mark2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mark2 build --build-base /home/reet/depth_ws/build/mark2/build install --record /home/reet/depth_ws/build/mark2/install.log --single-version-externally-managed install_data
+[0.930s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/mark2' for CMake config files
+[0.931s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/mark2/lib'
+[0.931s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/mark2/bin'
+[0.931s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/mark2/lib/pkgconfig/mark2.pc'
+[0.931s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages'
+[0.931s] Level 1:colcon.colcon_core.shell:create_environment_hook('mark2', 'pythonpath')
+[0.931s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/mark2/share/mark2/hook/pythonpath.ps1'
+[0.931s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/reet/depth_ws/install/mark2/share/mark2/hook/pythonpath.dsv'
+[0.931s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/mark2/share/mark2/hook/pythonpath.sh'
+[0.932s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/mark2/bin'
+[0.932s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mark2)
+[0.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/mark2/share/mark2/package.ps1'
+[0.932s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/reet/depth_ws/install/mark2/share/mark2/package.dsv'
+[0.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/mark2/share/mark2/package.sh'
+[0.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/mark2/share/mark2/package.bash'
+[0.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/mark2/share/mark2/package.zsh'
+[0.933s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/reet/depth_ws/install/mark2/share/colcon-core/packages/mark2)
+[0.941s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/nineeleven' for CMake module files
+[0.941s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/nineeleven' for CMake config files
+[0.941s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/reet/depth_ws/src/nineeleven' returned '0': PYTHONPATH=/home/reet/depth_ws/build/nineeleven/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nineeleven build --build-base /home/reet/depth_ws/build/nineeleven/build install --record /home/reet/depth_ws/build/nineeleven/install.log --single-version-externally-managed install_data
+[0.942s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/nineeleven/lib'
+[0.942s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/nineeleven/bin'
+[0.942s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/nineeleven/lib/pkgconfig/nineeleven.pc'
+[0.943s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages'
+[0.943s] Level 1:colcon.colcon_core.shell:create_environment_hook('nineeleven', 'pythonpath')
+[0.943s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/nineeleven/share/nineeleven/hook/pythonpath.ps1'
+[0.943s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/reet/depth_ws/install/nineeleven/share/nineeleven/hook/pythonpath.dsv'
+[0.943s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/reet/depth_ws/install/nineeleven/share/nineeleven/hook/pythonpath.sh'
+[0.944s] Level 1:colcon.colcon_core.environment:checking '/home/reet/depth_ws/install/nineeleven/bin'
+[0.944s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nineeleven)
+[0.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/nineeleven/share/nineeleven/package.ps1'
+[0.944s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/reet/depth_ws/install/nineeleven/share/nineeleven/package.dsv'
+[0.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/nineeleven/share/nineeleven/package.sh'
+[0.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/nineeleven/share/nineeleven/package.bash'
+[0.945s] INFO:colcon.colcon_core.shell:Creating package script '/home/reet/depth_ws/install/nineeleven/share/nineeleven/package.zsh'
+[0.945s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/reet/depth_ws/install/nineeleven/share/colcon-core/packages/nineeleven)
+[0.945s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.945s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.945s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.945s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.948s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.948s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.948s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.956s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.956s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/reet/depth_ws/install/local_setup.ps1'
+[0.957s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/reet/depth_ws/install/_local_setup_util_ps1.py'
+[0.957s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/reet/depth_ws/install/setup.ps1'
+[0.958s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/reet/depth_ws/install/local_setup.sh'
+[0.958s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/reet/depth_ws/install/_local_setup_util_sh.py'
+[0.958s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/reet/depth_ws/install/setup.sh'
+[0.959s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/reet/depth_ws/install/local_setup.bash'
+[0.959s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/reet/depth_ws/install/setup.bash'
+[0.960s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/reet/depth_ws/install/local_setup.zsh'
+[0.960s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/reet/depth_ws/install/setup.zsh'

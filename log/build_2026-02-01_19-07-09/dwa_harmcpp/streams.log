@@ -1,0 +1,11 @@
+[0.014s] Invoking command in '/home/reet/depth_ws/build/dwa_harmcpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/reet/depth_ws/build/dwa_harmcpp -- -j24 -l24
+[0.155s] [ 50%] [32mBuilding CXX object CMakeFiles/points_filter_node.dir/src/points.cpp.o[0m
+[5.786s] [01m[K/home/reet/depth_ws/src/dwa_harmcpp/src/points.cpp:[m[K In constructor ‘[01m[KMyNode::MyNode()[m[K’:
+[5.786s] [01m[K/home/reet/depth_ws/src/dwa_harmcpp/src/points.cpp:34:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_qos[m[K’ was not declared in this scope; did you mean ‘[01m[Ksensor_msgs[m[K’?
+[5.786s]    34 |         [01;31m[Ksensor_qos[m[K
+[5.787s]       |         [01;31m[K^~~~~~~~~~[m[K
+[5.787s]       |         [32m[Ksensor_msgs[m[K
+[5.788s] gmake[2]: *** [CMakeFiles/points_filter_node.dir/build.make:76: CMakeFiles/points_filter_node.dir/src/points.cpp.o] Error 1
+[5.788s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/points_filter_node.dir/all] Error 2
+[5.789s] gmake: *** [Makefile:146: all] Error 2
+[5.791s] Invoked command in '/home/reet/depth_ws/build/dwa_harmcpp' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/reet/depth_ws/build/dwa_harmcpp -- -j24 -l24

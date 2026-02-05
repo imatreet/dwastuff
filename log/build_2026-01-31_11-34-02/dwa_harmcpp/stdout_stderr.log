@@ -1,0 +1,29 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/points_filter_node.dir/src/points.cpp.o[0m
+[100%] [32m[1mLinking CXX executable points_filter_node[0m
+[100%] Built target points_filter_node
+-- Install configuration: ""
+-- Installing: /home/reet/depth_ws/install/dwa_harmcpp/lib/dwa_harmcpp/points_filter_node
+-- Set runtime path of "/home/reet/depth_ws/install/dwa_harmcpp/lib/dwa_harmcpp/points_filter_node" to ""
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/launch
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/launch/sim.launch.py
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/launch/aeroplane.launch.py
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/urdf
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/urdf/car.sdf
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/urdf/car.urdf
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/world
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/world/empty.sdf
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/ament_index/resource_index/package_run_dependencies/dwa_harmcpp
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/ament_index/resource_index/parent_prefix_path/dwa_harmcpp
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/ament_prefix_path.sh
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/path.sh
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/path.dsv
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.bash
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.sh
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.zsh
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.dsv
+-- Installing: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.dsv
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/ament_index/resource_index/packages/dwa_harmcpp
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/cmake/dwa_harmcppConfig.cmake
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/cmake/dwa_harmcppConfig-version.cmake
+-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.xml

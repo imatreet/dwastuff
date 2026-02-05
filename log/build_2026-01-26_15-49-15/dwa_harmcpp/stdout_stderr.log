@@ -1,0 +1,8 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/points_filter_node.dir/src/points.cpp.o[0m
+[01m[K/home/reet/depth_ws/src/dwa_harmcpp/src/points.cpp:[m[K In constructor ‘[01m[KMyNode::MyNode()[m[K’:
+[01m[K/home/reet/depth_ws/src/dwa_harmcpp/src/points.cpp:35:7:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+   35 |       [01;31m[K)[m[K;
+      |       [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/points_filter_node.dir/build.make:76: CMakeFiles/points_filter_node.dir/src/points.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/points_filter_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,5 @@
+[console_scripts]
+dwa = nineeleven.dwaish:main
+gogo = nineeleven.gogo:main
+pythonnode = nineeleven.pythonnode:main
+pythonnodetwo = nineeleven.pythonnodetwo:main

@@ -1,0 +1,202 @@
+[0.000000] (-) TimerEvent: {}
+[0.000579] (dwa_harmcpp) JobQueued: {'identifier': 'dwa_harmcpp', 'dependencies': OrderedDict()}
+[0.000604] (mark2) JobQueued: {'identifier': 'mark2', 'dependencies': OrderedDict()}
+[0.000631] (nineeleven) JobQueued: {'identifier': 'nineeleven', 'dependencies': OrderedDict()}
+[0.000992] (dwa_harmcpp) JobStarted: {'identifier': 'dwa_harmcpp'}
+[0.006506] (mark2) JobStarted: {'identifier': 'mark2'}
+[0.012646] (nineeleven) JobStarted: {'identifier': 'nineeleven'}
+[0.021243] (dwa_harmcpp) JobProgress: {'identifier': 'dwa_harmcpp', 'progress': 'cmake'}
+[0.021810] (dwa_harmcpp) JobProgress: {'identifier': 'dwa_harmcpp', 'progress': 'build'}
+[0.021836] (dwa_harmcpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/reet/depth_ws/build/dwa_harmcpp', '--', '-j24', '-l24'], 'cwd': '/home/reet/depth_ws/build/dwa_harmcpp', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/reet/ardupilot_gazebo/build:/home/reet/gz_ws/install/lib'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/reet/ardupilot_gazebo/models:/home/reet/ardupilot_gazebo/worlds:/home/reet/ardupilot_gazebo/models:/home/reet/ardupilot_gazebo/worlds:/home/reet/depth_ws/src/mark2:/home/reet/SITL_Models/Gazebo/models:/home/reet/SITL_Models/Gazebo/worlds:/home/reet/SITL_Models/Gazebo/models:/home/reet/SITL_Models/Gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'reet'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/reet'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '3795'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('COLCON_PREFIX_PATH', '/home/reet/depth_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'reet'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'reet'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot_gazebo/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/lib/ccache:/home/reet/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/home/reet/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/reet/.local/bin'), ('SESSION_MANAGER', 'local/potato:@/tmp/.ICE-unix/2427,unix/potato:/tmp/.ICE-unix/2427'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c120392a_e62c_4dee_bb35_032a3a2d6a38'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.92'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/home/reet/depth_ws/install/dwa_harmcpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/reet/depth_ws/build/dwa_harmcpp'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/reet/depth_ws/install/dwa_harmcpp:/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/opt/ros/humble')]), 'shell': False}
+[0.100075] (-) TimerEvent: {}
+[0.175290] (dwa_harmcpp) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/points_filter_node.dir/src/points.cpp.o\x1b[0m\n'}
+[0.200163] (-) TimerEvent: {}
+[0.300499] (-) TimerEvent: {}
+[0.401723] (-) TimerEvent: {}
+[0.502006] (-) TimerEvent: {}
+[0.602942] (-) TimerEvent: {}
+[0.700737] (nineeleven) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/nineeleven', 'build', '--build-base', '/home/reet/depth_ws/build/nineeleven/build', 'install', '--record', '/home/reet/depth_ws/build/nineeleven/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/reet/depth_ws/src/nineeleven', 'env': {'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/reet/ardupilot_gazebo/build:/home/reet/gz_ws/install/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/home/reet/ardupilot_gazebo/models:/home/reet/ardupilot_gazebo/worlds:/home/reet/ardupilot_gazebo/models:/home/reet/ardupilot_gazebo/worlds:/home/reet/depth_ws/src/mark2:/home/reet/SITL_Models/Gazebo/models:/home/reet/SITL_Models/Gazebo/worlds:/home/reet/SITL_Models/Gazebo/models:/home/reet/SITL_Models/Gazebo/worlds', 'LANGUAGE': 'en_IN:en', 'USER': 'reet', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/reet', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3795', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_colcon_cd_root': '/opt/ros/humble/', 'COLCON_PREFIX_PATH': '/home/reet/depth_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'reet', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'reet', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': ':/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot_gazebo/models', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '1', 'WINDOWPATH': '2', 'PATH': '/opt/ros/humble/bin:/usr/lib/ccache:/home/reet/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/home/reet/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/reet/.local/bin', 'SESSION_MANAGER': 'local/potato:@/tmp/.ICE-unix/2427,unix/potato:/tmp/.ICE-unix/2427', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c120392a_e62c_4dee_bb35_032a3a2d6a38', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.92', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/home/reet/depth_ws/install/dwa_harmcpp:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GZ_VERSION': 'harmonic', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/reet/depth_ws/build/nineeleven', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/reet/depth_ws/build/nineeleven/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/reet/depth_ws/install/dwa_harmcpp'}, 'shell': False}
+[0.703004] (-) TimerEvent: {}
+[0.704143] (mark2) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/mark2', 'build', '--build-base', '/home/reet/depth_ws/build/mark2/build', 'install', '--record', '/home/reet/depth_ws/build/mark2/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/reet/depth_ws/src/mark2', 'env': {'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/reet/ardupilot_gazebo/build:/home/reet/gz_ws/install/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/home/reet/ardupilot_gazebo/models:/home/reet/ardupilot_gazebo/worlds:/home/reet/ardupilot_gazebo/models:/home/reet/ardupilot_gazebo/worlds:/home/reet/depth_ws/src/mark2:/home/reet/SITL_Models/Gazebo/models:/home/reet/SITL_Models/Gazebo/worlds:/home/reet/SITL_Models/Gazebo/models:/home/reet/SITL_Models/Gazebo/worlds', 'LANGUAGE': 'en_IN:en', 'USER': 'reet', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/reet', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3795', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_colcon_cd_root': '/opt/ros/humble/', 'COLCON_PREFIX_PATH': '/home/reet/depth_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'reet', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'reet', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': ':/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot_gazebo/models', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '1', 'WINDOWPATH': '2', 'PATH': '/opt/ros/humble/bin:/usr/lib/ccache:/home/reet/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/home/reet/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/reet/.local/bin', 'SESSION_MANAGER': 'local/potato:@/tmp/.ICE-unix/2427,unix/potato:/tmp/.ICE-unix/2427', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c120392a_e62c_4dee_bb35_032a3a2d6a38', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.92', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/home/reet/depth_ws/install/dwa_harmcpp:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GZ_VERSION': 'harmonic', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/reet/depth_ws/build/mark2', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/reet/depth_ws/build/mark2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/reet/depth_ws/install/dwa_harmcpp'}, 'shell': False}
+[0.803116] (-) TimerEvent: {}
+[0.825157] (nineeleven) StderrLine: {'line': b"/home/reet/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'\n"}
+[0.825319] (nineeleven) StderrLine: {'line': b'  warnings.warn(msg)\n'}
+[0.888933] (nineeleven) StdoutLine: {'line': b'running egg_info\n'}
+[0.897498] (mark2) StdoutLine: {'line': b'running egg_info\n'}
+[0.899863] (nineeleven) StdoutLine: {'line': b'writing ../../build/nineeleven/nineeleven.egg-info/PKG-INFO\n'}
+[0.900273] (nineeleven) StdoutLine: {'line': b'writing dependency_links to ../../build/nineeleven/nineeleven.egg-info/dependency_links.txt\n'}
+[0.900323] (nineeleven) StdoutLine: {'line': b'writing entry points to ../../build/nineeleven/nineeleven.egg-info/entry_points.txt\n'}
+[0.900378] (nineeleven) StdoutLine: {'line': b'writing requirements to ../../build/nineeleven/nineeleven.egg-info/requires.txt\n'}
+[0.900412] (nineeleven) StdoutLine: {'line': b'writing top-level names to ../../build/nineeleven/nineeleven.egg-info/top_level.txt\n'}
+[0.904426] (-) TimerEvent: {}
+[0.906594] (mark2) StdoutLine: {'line': b'writing ../../build/mark2/mark2.egg-info/PKG-INFO\n'}
+[0.907537] (mark2) StdoutLine: {'line': b'writing dependency_links to ../../build/mark2/mark2.egg-info/dependency_links.txt\n'}
+[0.907754] (mark2) StdoutLine: {'line': b'writing entry points to ../../build/mark2/mark2.egg-info/entry_points.txt\n'}
+[0.907952] (mark2) StdoutLine: {'line': b'writing requirements to ../../build/mark2/mark2.egg-info/requires.txt\n'}
+[0.908705] (mark2) StdoutLine: {'line': b'writing top-level names to ../../build/mark2/mark2.egg-info/top_level.txt\n'}
+[0.922409] (nineeleven) StdoutLine: {'line': b"reading manifest file '../../build/nineeleven/nineeleven.egg-info/SOURCES.txt'\n"}
+[0.923707] (nineeleven) StdoutLine: {'line': b"writing manifest file '../../build/nineeleven/nineeleven.egg-info/SOURCES.txt'\n"}
+[0.923754] (nineeleven) StdoutLine: {'line': b'running build\n'}
+[0.923802] (nineeleven) StdoutLine: {'line': b'running build_py\n'}
+[0.924319] (nineeleven) StdoutLine: {'line': b'copying nineeleven/pythonnode.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven\n'}
+[0.925099] (nineeleven) StdoutLine: {'line': b'copying nineeleven/dwaish.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven\n'}
+[0.926088] (nineeleven) StdoutLine: {'line': b'copying nineeleven/__init__.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven\n'}
+[0.927182] (nineeleven) StdoutLine: {'line': b'copying nineeleven/pythonnodetwo.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven\n'}
+[0.929182] (nineeleven) StdoutLine: {'line': b'copying nineeleven/open3d_conversions.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven\n'}
+[0.929675] (nineeleven) StdoutLine: {'line': b'running install\n'}
+[0.931882] (mark2) StdoutLine: {'line': b"reading manifest file '../../build/mark2/mark2.egg-info/SOURCES.txt'\n"}
+[0.932963] (mark2) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[0.933009] (mark2) StdoutLine: {'line': b"writing manifest file '../../build/mark2/mark2.egg-info/SOURCES.txt'\n"}
+[0.933040] (mark2) StdoutLine: {'line': b'running build\n'}
+[0.933070] (mark2) StdoutLine: {'line': b'running build_py\n'}
+[0.935113] (mark2) StdoutLine: {'line': b'running install\n'}
+[0.936146] (nineeleven) StdoutLine: {'line': b'running install_lib\n'}
+[0.939234] (mark2) StdoutLine: {'line': b'running install_lib\n'}
+[0.950320] (mark2) StdoutLine: {'line': b'running install_data\n'}
+[0.951019] (mark2) StdoutLine: {'line': b'copying launch/gz.launch.py -> /home/reet/depth_ws/install/mark2/share/mark2/launch\n'}
+[0.951442] (nineeleven) StdoutLine: {'line': b'copying /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven/dwaish.py -> /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven\n'}
+[0.951533] (nineeleven) StdoutLine: {'line': b'byte-compiling /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven/dwaish.py to dwaish.cpython-310.pyc\n'}
+[0.952243] (mark2) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.953459] (nineeleven) StdoutLine: {'line': b'running install_data\n'}
+[0.953680] (nineeleven) StdoutLine: {'line': b'copying resource/nineeleven -> /home/reet/depth_ws/install/nineeleven/share/ament_index/resource_index/packages\n'}
+[0.953847] (nineeleven) StdoutLine: {'line': b'copying package.xml -> /home/reet/depth_ws/install/nineeleven/share/nineeleven\n'}
+[0.954075] (nineeleven) StdoutLine: {'line': b'copying launch/gazebo2.launch.py -> /home/reet/depth_ws/install/nineeleven/share/nineeleven/launch\n'}
+[0.954581] (nineeleven) StdoutLine: {'line': b'copying urdf/car.urdf -> /home/reet/depth_ws/install/nineeleven/share/nineeleven/urdf\n'}
+[0.954810] (nineeleven) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.964681] (mark2) StdoutLine: {'line': b"removing '/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[0.964928] (mark2) StdoutLine: {'line': b'Copying ../../build/mark2/mark2.egg-info to /home/reet/depth_ws/install/mark2/lib/python3.10/site-packages/mark2-0.0.0-py3.10.egg-info\n'}
+[0.966864] (mark2) StdoutLine: {'line': b'running install_scripts\n'}
+[0.967840] (nineeleven) StdoutLine: {'line': b"removing '/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[0.967889] (nineeleven) StdoutLine: {'line': b'Copying ../../build/nineeleven/nineeleven.egg-info to /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven-0.0.0-py3.10.egg-info\n'}
+[0.968163] (nineeleven) StdoutLine: {'line': b'running install_scripts\n'}
+[1.004516] (-) TimerEvent: {}
+[1.053557] (mark2) StdoutLine: {'line': b'Installing apf script to /home/reet/depth_ws/install/mark2/lib/mark2\n'}
+[1.055465] (mark2) StdoutLine: {'line': b'Installing astar script to /home/reet/depth_ws/install/mark2/lib/mark2\n'}
+[1.055524] (mark2) StdoutLine: {'line': b'Installing controller script to /home/reet/depth_ws/install/mark2/lib/mark2\n'}
+[1.055564] (mark2) StdoutLine: {'line': b'Installing data_converter script to /home/reet/depth_ws/install/mark2/lib/mark2\n'}
+[1.055602] (mark2) StdoutLine: {'line': b'Installing dwa script to /home/reet/depth_ws/install/mark2/lib/mark2\n'}
+[1.055635] (mark2) StdoutLine: {'line': b'Installing pythonnode script to /home/reet/depth_ws/install/mark2/lib/mark2\n'}
+[1.055667] (nineeleven) StdoutLine: {'line': b'Installing dwa script to /home/reet/depth_ws/install/nineeleven/lib/nineeleven\n'}
+[1.056571] (mark2) StdoutLine: {'line': b"writing list of installed files to '/home/reet/depth_ws/build/mark2/install.log'\n"}
+[1.056602] (nineeleven) StdoutLine: {'line': b'Installing pythonnode script to /home/reet/depth_ws/install/nineeleven/lib/nineeleven\n'}
+[1.056629] (nineeleven) StdoutLine: {'line': b'Installing pythonnodetwo script to /home/reet/depth_ws/install/nineeleven/lib/nineeleven\n'}
+[1.056662] (nineeleven) StdoutLine: {'line': b"writing list of installed files to '/home/reet/depth_ws/build/nineeleven/install.log'\n"}
+[1.076618] (mark2) CommandEnded: {'returncode': 0}
+[1.086343] (mark2) JobEnded: {'identifier': 'mark2', 'rc': 0}
+[1.087012] (nineeleven) CommandEnded: {'returncode': 0}
+[1.090206] (nineeleven) JobEnded: {'identifier': 'nineeleven', 'rc': 0}
+[1.104619] (-) TimerEvent: {}
+[1.207069] (-) TimerEvent: {}
+[1.309174] (-) TimerEvent: {}
+[1.409475] (-) TimerEvent: {}
+[1.510006] (-) TimerEvent: {}
+[1.610237] (-) TimerEvent: {}
+[1.710491] (-) TimerEvent: {}
+[1.813071] (-) TimerEvent: {}
+[1.913314] (-) TimerEvent: {}
+[2.013667] (-) TimerEvent: {}
+[2.115243] (-) TimerEvent: {}
+[2.218886] (-) TimerEvent: {}
+[2.319140] (-) TimerEvent: {}
+[2.420888] (-) TimerEvent: {}
+[2.521187] (-) TimerEvent: {}
+[2.621447] (-) TimerEvent: {}
+[2.722458] (-) TimerEvent: {}
+[2.822709] (-) TimerEvent: {}
+[2.922997] (-) TimerEvent: {}
+[3.023259] (-) TimerEvent: {}
+[3.123844] (-) TimerEvent: {}
+[3.224077] (-) TimerEvent: {}
+[3.325221] (-) TimerEvent: {}
+[3.425488] (-) TimerEvent: {}
+[3.527039] (-) TimerEvent: {}
+[3.627607] (-) TimerEvent: {}
+[3.727911] (-) TimerEvent: {}
+[3.829436] (-) TimerEvent: {}
+[3.929680] (-) TimerEvent: {}
+[4.031612] (-) TimerEvent: {}
+[4.132122] (-) TimerEvent: {}
+[4.232375] (-) TimerEvent: {}
+[4.333071] (-) TimerEvent: {}
+[4.433357] (-) TimerEvent: {}
+[4.533816] (-) TimerEvent: {}
+[4.634689] (-) TimerEvent: {}
+[4.735532] (-) TimerEvent: {}
+[4.835787] (-) TimerEvent: {}
+[4.936072] (-) TimerEvent: {}
+[5.036414] (-) TimerEvent: {}
+[5.136738] (-) TimerEvent: {}
+[5.237100] (-) TimerEvent: {}
+[5.338434] (-) TimerEvent: {}
+[5.438674] (-) TimerEvent: {}
+[5.539138] (-) TimerEvent: {}
+[5.640213] (-) TimerEvent: {}
+[5.741884] (-) TimerEvent: {}
+[5.842128] (-) TimerEvent: {}
+[5.942376] (-) TimerEvent: {}
+[6.043031] (-) TimerEvent: {}
+[6.143799] (-) TimerEvent: {}
+[6.244196] (-) TimerEvent: {}
+[6.344889] (-) TimerEvent: {}
+[6.445138] (-) TimerEvent: {}
+[6.545461] (-) TimerEvent: {}
+[6.646902] (-) TimerEvent: {}
+[6.747368] (-) TimerEvent: {}
+[6.847714] (-) TimerEvent: {}
+[6.949665] (-) TimerEvent: {}
+[7.049965] (-) TimerEvent: {}
+[7.151706] (-) TimerEvent: {}
+[7.253719] (-) TimerEvent: {}
+[7.354861] (-) TimerEvent: {}
+[7.455534] (-) TimerEvent: {}
+[7.556880] (-) TimerEvent: {}
+[7.658975] (-) TimerEvent: {}
+[7.759580] (-) TimerEvent: {}
+[7.859825] (-) TimerEvent: {}
+[7.960134] (-) TimerEvent: {}
+[8.060383] (-) TimerEvent: {}
+[8.160661] (-) TimerEvent: {}
+[8.260928] (-) TimerEvent: {}
+[8.363312] (-) TimerEvent: {}
+[8.463569] (-) TimerEvent: {}
+[8.514511] (dwa_harmcpp) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable points_filter_node\x1b[0m\n'}
+[8.563690] (-) TimerEvent: {}
+[8.664112] (-) TimerEvent: {}
+[8.764457] (-) TimerEvent: {}
+[8.864720] (-) TimerEvent: {}
+[8.965008] (-) TimerEvent: {}
+[9.065276] (-) TimerEvent: {}
+[9.165600] (-) TimerEvent: {}
+[9.265857] (-) TimerEvent: {}
+[9.296022] (dwa_harmcpp) StdoutLine: {'line': b'[100%] Built target points_filter_node\n'}
+[9.303680] (dwa_harmcpp) CommandEnded: {'returncode': 0}
+[9.304847] (dwa_harmcpp) JobProgress: {'identifier': 'dwa_harmcpp', 'progress': 'install'}
+[9.310981] (dwa_harmcpp) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/reet/depth_ws/build/dwa_harmcpp'], 'cwd': '/home/reet/depth_ws/build/dwa_harmcpp', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/reet/ardupilot_gazebo/build:/home/reet/gz_ws/install/lib'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/reet/ardupilot_gazebo/models:/home/reet/ardupilot_gazebo/worlds:/home/reet/ardupilot_gazebo/models:/home/reet/ardupilot_gazebo/worlds:/home/reet/depth_ws/src/mark2:/home/reet/SITL_Models/Gazebo/models:/home/reet/SITL_Models/Gazebo/worlds:/home/reet/SITL_Models/Gazebo/models:/home/reet/SITL_Models/Gazebo/worlds'), ('LANGUAGE', 'en_IN:en'), ('USER', 'reet'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/reet'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '3795'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_colcon_cd_root', '/opt/ros/humble/'), ('COLCON_PREFIX_PATH', '/home/reet/depth_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'reet'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'reet'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot/Tools/autotest/models:/home/reet/ardupilot_gazebo/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/lib/ccache:/home/reet/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/home/reet/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/reet/.local/bin'), ('SESSION_MANAGER', 'local/potato:@/tmp/.ICE-unix/2427,unix/potato:/tmp/.ICE-unix/2427'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c120392a_e62c_4dee_bb35_032a3a2d6a38'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.92'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/home/reet/depth_ws/install/dwa_harmcpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/reet/depth_ws/build/dwa_harmcpp'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:/home/reet/depth_ws/install/mark2/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/reet/depth_ws/install/dwa_harmcpp:/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/opt/ros/humble')]), 'shell': False}
+[9.316385] (dwa_harmcpp) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.317042] (dwa_harmcpp) StdoutLine: {'line': b'-- Installing: /home/reet/depth_ws/install/dwa_harmcpp/lib/dwa_harmcpp/points_filter_node\n'}
+[9.318704] (dwa_harmcpp) StdoutLine: {'line': b'-- Set runtime path of "/home/reet/depth_ws/install/dwa_harmcpp/lib/dwa_harmcpp/points_filter_node" to ""\n'}
+[9.318800] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/launch\n'}
+[9.319223] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/launch/sim.launch.py\n'}
+[9.319859] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/urdf\n'}
+[9.320174] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/urdf/car.sdf\n'}
+[9.320207] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/urdf/car.urdf\n'}
+[9.320237] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/world\n'}
+[9.320853] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/world/empty.sdf\n'}
+[9.320936] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/ament_index/resource_index/package_run_dependencies/dwa_harmcpp\n'}
+[9.320979] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/ament_index/resource_index/parent_prefix_path/dwa_harmcpp\n'}
+[9.321013] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/ament_prefix_path.sh\n'}
+[9.321045] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/ament_prefix_path.dsv\n'}
+[9.321075] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/path.sh\n'}
+[9.321103] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/environment/path.dsv\n'}
+[9.321132] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.bash\n'}
+[9.321159] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.sh\n'}
+[9.321185] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.zsh\n'}
+[9.321212] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/local_setup.dsv\n'}
+[9.321238] (dwa_harmcpp) StdoutLine: {'line': b'-- Installing: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.dsv\n'}
+[9.321263] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/ament_index/resource_index/packages/dwa_harmcpp\n'}
+[9.321322] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/cmake/dwa_harmcppConfig.cmake\n'}
+[9.321363] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/cmake/dwa_harmcppConfig-version.cmake\n'}
+[9.321388] (dwa_harmcpp) StdoutLine: {'line': b'-- Up-to-date: /home/reet/depth_ws/install/dwa_harmcpp/share/dwa_harmcpp/package.xml\n'}
+[9.321928] (dwa_harmcpp) CommandEnded: {'returncode': 0}
+[9.329667] (dwa_harmcpp) JobEnded: {'identifier': 'dwa_harmcpp', 'rc': 0}
+[9.331127] (-) EventReactorShutdown: {}

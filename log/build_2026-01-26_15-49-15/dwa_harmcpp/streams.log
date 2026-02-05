@@ -1,0 +1,10 @@
+[0.017s] Invoking command in '/home/reet/depth_ws/build/dwa_harmcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/opt/ros/humble /usr/bin/cmake --build /home/reet/depth_ws/build/dwa_harmcpp -- -j24 -l24
+[0.173s] [ 50%] [32mBuilding CXX object CMakeFiles/points_filter_node.dir/src/points.cpp.o[0m
+[6.204s] [01m[K/home/reet/depth_ws/src/dwa_harmcpp/src/points.cpp:[m[K In constructor ‘[01m[KMyNode::MyNode()[m[K’:
+[6.204s] [01m[K/home/reet/depth_ws/src/dwa_harmcpp/src/points.cpp:35:7:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+[6.204s]    35 |       [01;31m[K)[m[K;
+[6.204s]       |       [01;31m[K^[m[K
+[6.206s] gmake[2]: *** [CMakeFiles/points_filter_node.dir/build.make:76: CMakeFiles/points_filter_node.dir/src/points.cpp.o] Error 1
+[6.207s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/points_filter_node.dir/all] Error 2
+[6.207s] gmake: *** [Makefile:146: all] Error 2
+[6.210s] Invoked command in '/home/reet/depth_ws/build/dwa_harmcpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/reet/depth_ws/install/nineeleven:/home/reet/depth_ws/install/mark2:/opt/ros/humble /usr/bin/cmake --build /home/reet/depth_ws/build/dwa_harmcpp -- -j24 -l24

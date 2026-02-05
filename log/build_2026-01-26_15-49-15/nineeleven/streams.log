@@ -1,0 +1,38 @@
+[0.748s] Invoking command in '/home/reet/depth_ws/src/nineeleven': PYTHONPATH=/home/reet/depth_ws/build/nineeleven/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nineeleven build --build-base /home/reet/depth_ws/build/nineeleven/build install --record /home/reet/depth_ws/build/nineeleven/install.log --single-version-externally-managed install_data
+[0.897s] /home/reet/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[0.897s]   warnings.warn(msg)
+[0.970s] running egg_info
+[0.979s] writing ../../build/nineeleven/nineeleven.egg-info/PKG-INFO
+[0.979s] writing dependency_links to ../../build/nineeleven/nineeleven.egg-info/dependency_links.txt
+[0.979s] writing entry points to ../../build/nineeleven/nineeleven.egg-info/entry_points.txt
+[0.979s] writing requirements to ../../build/nineeleven/nineeleven.egg-info/requires.txt
+[0.980s] writing top-level names to ../../build/nineeleven/nineeleven.egg-info/top_level.txt
+[1.003s] reading manifest file '../../build/nineeleven/nineeleven.egg-info/SOURCES.txt'
+[1.003s] writing manifest file '../../build/nineeleven/nineeleven.egg-info/SOURCES.txt'
+[1.003s] running build
+[1.004s] running build_py
+[1.004s] copying nineeleven/pythonnode.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven
+[1.004s] copying nineeleven/dwaish.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven
+[1.004s] copying nineeleven/__init__.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven
+[1.004s] copying nineeleven/pythonnodetwo.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven
+[1.004s] copying nineeleven/open3d_conversions.py -> /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven
+[1.004s] running install
+[1.008s] running install_lib
+[1.020s] copying /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven/dwaish.py -> /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven
+[1.020s] copying /home/reet/depth_ws/build/nineeleven/build/lib/nineeleven/pythonnodetwo.py -> /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven
+[1.021s] byte-compiling /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven/dwaish.py to dwaish.cpython-310.pyc
+[1.023s] byte-compiling /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven/pythonnodetwo.py to pythonnodetwo.cpython-310.pyc
+[1.024s] running install_data
+[1.024s] copying resource/nineeleven -> /home/reet/depth_ws/install/nineeleven/share/ament_index/resource_index/packages
+[1.024s] copying package.xml -> /home/reet/depth_ws/install/nineeleven/share/nineeleven
+[1.025s] copying launch/gazebo2.launch.py -> /home/reet/depth_ws/install/nineeleven/share/nineeleven/launch
+[1.025s] copying urdf/car.urdf -> /home/reet/depth_ws/install/nineeleven/share/nineeleven/urdf
+[1.026s] running install_egg_info
+[1.040s] removing '/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven-0.0.0-py3.10.egg-info' (and everything under it)
+[1.040s] Copying ../../build/nineeleven/nineeleven.egg-info to /home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages/nineeleven-0.0.0-py3.10.egg-info
+[1.040s] running install_scripts
+[1.142s] Installing dwa script to /home/reet/depth_ws/install/nineeleven/lib/nineeleven
+[1.142s] Installing pythonnode script to /home/reet/depth_ws/install/nineeleven/lib/nineeleven
+[1.142s] Installing pythonnodetwo script to /home/reet/depth_ws/install/nineeleven/lib/nineeleven
+[1.142s] writing list of installed files to '/home/reet/depth_ws/build/nineeleven/install.log'
+[1.161s] Invoked command in '/home/reet/depth_ws/src/nineeleven' returned '0': PYTHONPATH=/home/reet/depth_ws/build/nineeleven/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/reet/depth_ws/install/nineeleven/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nineeleven build --build-base /home/reet/depth_ws/build/nineeleven/build install --record /home/reet/depth_ws/build/nineeleven/install.log --single-version-externally-managed install_data
